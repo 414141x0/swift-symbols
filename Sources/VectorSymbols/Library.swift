@@ -111,6 +111,11 @@ extension Symbol {
     public static let pause = Symbol("pause", "M8.5 6 L8.5 18 | M15.5 6 L15.5 18")
     public static let stop = Symbol("stop", "R6 6 12 12 2.5")
     public static let speaker = Symbol("speaker", "M4 9.8 L7 9.8 L11.5 6 L11.5 18 L7 14.2 L4 14.2 Z | A11.5 12 4 -42 42 | A11.5 12 7.2 -45 45 | A11.5 12 10.2 -45 45")
+    public static let speakerOff = Symbol("speakerOff", "M4 9.8 L7 9.8 L11.5 6 L11.5 18 L7 14.2 L4 14.2 Z | M15.4 9.4 L20.6 14.6 M20.6 9.4 L15.4 14.6")
+    /// Ten seconds on, and back. Films go the same way wherever one reads from.
+    public static let skipForward = Symbol("skipForward", "A12 12.4 8.3 -27 -320 | M19.4 4.2 L19.4 8.6 L15 8.6 | M8.9 11 L10.2 10 L10.2 15.2 M14.1 10 A14.1 11.5 1.5 -90 0 L15.6 13.7 A14.1 13.7 1.5 0 180 L12.6 11.5 A14.1 11.5 1.5 180 270")
+    public static let skipBack = Symbol("skipBack", "A12 12.4 8.3 -153 140 | M4.6 4.2 L4.6 8.6 L9 8.6 | M8.9 11 L10.2 10 L10.2 15.2 M14.1 10 A14.1 11.5 1.5 -90 0 L15.6 13.7 A14.1 13.7 1.5 0 180 L12.6 11.5 A14.1 11.5 1.5 180 270")
+    public static let captions = Symbol("captions", "R3 5.5 18 13 3 | M6.8 14.8 L11 14.8 M13.6 14.8 L17.2 14.8 | M6.8 11.4 L8.8 11.4 M11.4 11.4 L17.2 11.4")
     public static let wave = Symbol("wave", "f: O12 18 1.4 | A12 18 5 -135 -45 | A12 18 9 -135 -45 | A12 18 13 -135 -45")
     public static let waveform = Symbol("waveform", "M4.5 10.5 L4.5 13.5 M12 4.5 L12 19.5 M19.5 10.5 L19.5 13.5 | M8.25 7.5 L8.25 16.5 M15.75 8.5 L15.75 15.5")
     public static let spinner = Symbol("spinner", "A12 12 8.5 -90 180")
@@ -126,6 +131,6 @@ extension Symbol {
         .pin, .wand, .house, .folder, .document, .book, .calendar, .clock, .bell, .mail, .chat, .phone, .person,
         .people, .cart, .tag, .bookmark, .flag, .heart, .heartFilled, .star, .starFilled, .bolt, .globe, .cloud, .sun,
         .moon, .microphone, .camera, .photo, .window, .card, .terminal, .agent, .chart, .play, .playFilled, .pause,
-        .stop, .speaker, .wave, .waveform, .spinner, .battery,
+        .stop, .speaker, .speakerOff, .skipBack, .skipForward, .captions, .wave, .waveform, .spinner, .battery,
     ]
 }

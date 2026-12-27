@@ -24,5 +24,5 @@ let mine = Symbol("mine", "M5 12 L19 12 | s: O12 12 9")
 `Notation.swift` explains the language in which they are written. The drawings are made for this package and are under the MIT license, like the code.
 
 ```swift
-.package(url: "https://github.com/414141x0/swift-symbols.git", from: "0.1.0")
+.package(url: "https://github.com/414141x0/swift-symbols.git", from: "0.3.0")
 ```
